@@ -13,7 +13,6 @@ public class SinePositionYScript : MonoBehaviour
     // Update is called once per frame
     private void Start()
     {
-        //test comment
         startPos = transform.position;
         if (randomiseStart)
         {

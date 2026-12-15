@@ -12,6 +12,7 @@ public class ShopSO : ScriptableObject
     public bool isPaused;
     public bool screenShake;
     public int rerollCost;
+    public int rerollsUsed;
 
     public int currentRound;
 

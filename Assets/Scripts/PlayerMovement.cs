@@ -62,34 +62,36 @@ public class PlayerMovement : MonoBehaviour
 
         if (!countdownSO.playerDead && !shopSO.inShop)
         {
+            Vector2 moveDirection = new Vector2(0, 0);
             if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
             {
                 currentAnimationID = 2;
                 sr.sprite = GetCurrentSprite(currentAnimationID);
-                rb.AddForce(basePlayerSpeed * (shopSO.moveSpeed + 1) * Time.deltaTime * Vector2.up, ForceMode2D.Impulse);
+                moveDirection = new Vector2(moveDirection.x, 1);
             }
-            else if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
-            {
-                currentAnimationID = 4;
-                sr.sprite = GetCurrentSprite(currentAnimationID);
-                rb.AddForce(basePlayerSpeed * (shopSO.moveSpeed + 1) * Time.deltaTime * Vector2.left, ForceMode2D.Impulse);
-            }
-            if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
+            else if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
             {
                 currentAnimationID = 1;
                 sr.sprite = GetCurrentSprite(currentAnimationID);
-                rb.AddForce(basePlayerSpeed * (shopSO.moveSpeed + 1) * Time.deltaTime * Vector2.down, ForceMode2D.Impulse);
+                moveDirection = new Vector2(moveDirection.x, -1);
+            }
+            if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
+            {
+                currentAnimationID = 4;
+                sr.sprite = GetCurrentSprite(currentAnimationID);
+                moveDirection = new Vector2(-1, moveDirection.y);
             }
             else if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
             {
                 currentAnimationID = 3;
                 sr.sprite = GetCurrentSprite(currentAnimationID);
-                rb.AddForce(basePlayerSpeed * (shopSO.moveSpeed + 1) * Time.deltaTime * Vector2.right, ForceMode2D.Impulse);
+                moveDirection = new Vector2(1, moveDirection.y);
             }
             else
             {
                 currentAnimationID = 0;
             }
+            rb.AddForce(basePlayerSpeed * (shopSO.moveSpeed + 1) * Time.deltaTime * moveDirection.normalized, ForceMode2D.Impulse);
         }
     }
     private Sprite GetCurrentSprite(int currentAnimationID)

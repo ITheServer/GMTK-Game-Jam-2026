@@ -5910,7 +5910,7 @@ MonoBehaviour:
   m_text: 'Reroll: $2'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
-  m_sharedMaterial: {fileID: 7789746416898750766, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
+  m_sharedMaterial: {fileID: 916718625508681119, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5973,7 +5973,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &283164510
@@ -7331,7 +7331,7 @@ RectTransform:
   - {fileID: 1257565535}
   - {fileID: 1667571749}
   - {fileID: 1151916750}
-  - {fileID: 1760171942}
+  - {fileID: 1271597830}
   - {fileID: 1552492750}
   - {fileID: 1432107736}
   m_Father: {fileID: 0}
@@ -7531,7 +7531,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.054901965, g: 0.16078432, b: 0.21960786, a: 0}
+  m_BackGroundColor: {r: 0.13333334, g: 0.09019608, b: 0.3019608, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -15768,7 +15768,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
-  nextStageButton: {fileID: 1760171941}
+  countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
+  nextStageButton: {fileID: 1271597829}
   commonCards:
   - {fileID: 2641195167386580100, guid: ff3d13077e3ede6418bef2bd6a4ed292, type: 3}
   - {fileID: 53530482871827456, guid: 911ce61a748117a43a8d5bf009434ad6, type: 3}
@@ -15813,6 +15814,45 @@ MonoBehaviour:
   m_Spacing: {x: 25, y: 0}
   m_Constraint: 2
   m_ConstraintCount: 1
+--- !u!1 &1271597829
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1271597830}
+  m_Layer: 5
+  m_Name: Upgrade Screen UI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1271597830
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1271597829}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2138507959}
+  - {fileID: 1649661078}
+  - {fileID: 1931899920}
+  - {fileID: 1760171942}
+  m_Father: {fileID: 491300869}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 124.999985, y: -65}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1337526270
 GameObject:
   m_ObjectHideFlags: 0
@@ -17658,11 +17698,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1760171942}
+  m_Father: {fileID: 1271597830}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -200, y: -34.999992}
+  m_AnchoredPosition: {x: -200.00003, y: -34.999992}
   m_SizeDelta: {x: 200, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1649661079
@@ -18525,7 +18565,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1760171942
 RectTransform:
   m_ObjectHideFlags: 0
@@ -18539,14 +18579,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2015643211}
-  - {fileID: 2138507959}
-  - {fileID: 1649661078}
-  - {fileID: 1931899920}
-  m_Father: {fileID: 491300869}
+  m_Father: {fileID: 1271597830}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 365, y: -200}
+  m_AnchoredPosition: {x: 49.99997, y: -50}
   m_SizeDelta: {x: 100, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1760171943
@@ -18605,7 +18642,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1760171941}
+      - m_Target: {fileID: 1271597829}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -24547,11 +24584,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1760171942}
+  m_Father: {fileID: 1271597830}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -24.999985, y: -34.999992}
+  m_AnchoredPosition: {x: -25.000015, y: -34.999992}
   m_SizeDelta: {x: 100, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1931899921
@@ -25191,13 +25228,13 @@ MonoBehaviour:
   m_text: Next Stage
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 916718625508681119, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4278190080
   m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -25254,7 +25291,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &2015643213
@@ -25557,11 +25594,11 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 283164508}
-  m_Father: {fileID: 1760171942}
+  m_Father: {fileID: 1271597830}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -195, y: -12.5}
+  m_AnchoredPosition: {x: -195.00003, y: -50.000004}
   m_SizeDelta: {x: 100, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2138507960

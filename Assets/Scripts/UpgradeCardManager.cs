@@ -7,6 +7,7 @@ using UnityEngine;
 public class UpgradeCardManager : MonoBehaviour
 {
     [SerializeField] private ShopSO shopSO;
+    [SerializeField] private CountdownSO countdownSO;
 
     [SerializeField] private GameObject nextStageButton;
 
@@ -30,7 +31,8 @@ public class UpgradeCardManager : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        shopSO.rerollCost = 2;
+        shopSO.rerollCost = 1;
+        shopSO.rerollsUsed = 0;
         shopSO.inShop = false;
         shopSO.upgradeCount = new int[12];
         //0 = coffee, 1 = snooze, 2 = iteration, 3 = another time, 4 = clock speed, 5 = cache money
@@ -55,7 +57,7 @@ public class UpgradeCardManager : MonoBehaviour
     private void Update()
     {
         rerollPriceText.SetText("Reroll: $" + (shopSO.rerollCost - shopSO.freeRerolls));
-        if (shopSO.freeRerolls > shopSO.rerollCost - 2)
+        if (shopSO.freeRerolls > shopSO.rerollsUsed)
         {
             rerollPriceText.SetText("Reroll: Free");
         }
@@ -98,7 +100,8 @@ public class UpgradeCardManager : MonoBehaviour
     }
     public void NextStage()
     {
-        shopSO.rerollCost = 2;
+        shopSO.rerollCost = Mathf.RoundToInt(1 * countdownSO.countDownMultiplier);
+        shopSO.rerollsUsed = 0;
         collectableGenerator.RemoveCollectables();
         ResetCards();
         countDownController.ResetCountDown();
@@ -110,10 +113,11 @@ public class UpgradeCardManager : MonoBehaviour
     }
     public void Reroll()
     {
-        if (shopSO.freeRerolls > shopSO.rerollCost - 2)
+        if (shopSO.freeRerolls > shopSO.rerollsUsed)
         {
             ResetCards();
             SpawnCards(3);
+            shopSO.rerollsUsed++;
             shopSO.rerollCost++;
         }
         else if (shopSO.money >= shopSO.rerollCost - shopSO.freeRerolls)
@@ -122,6 +126,7 @@ public class UpgradeCardManager : MonoBehaviour
             shopSO.money -= shopSO.rerollCost - shopSO.freeRerolls; 
             ResetCards();
             SpawnCards(3);
+            shopSO.rerollsUsed++;
             shopSO.rerollCost++;
         }
     }
