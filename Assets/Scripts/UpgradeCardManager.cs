@@ -106,7 +106,7 @@ public class UpgradeCardManager : MonoBehaviour
         ResetCards();
         countDownController.ResetCountDown();
         StartCoroutine(mazeGenerator.StartGeneration());
-        player.transform.position = new Vector2(2,2);
+        player.transform.position = new Vector2(0,0);
         shopSO.inShop = false;
         shopSO.clocksCollected = 0;
         shopSO.coinsCollected = 0;

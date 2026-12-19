@@ -16,6 +16,22 @@ PrefabInstance:
       propertyPath: m_text
       value: 'Cost: $6'
       objectReference: {fileID: 0}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_PressedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 713d1de0f7a93434eb89c90f55f3cf9b, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_DisabledSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 172c7eaadbd0cfd44a91994d3f7ad778, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_SelectedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 172c7eaadbd0cfd44a91994d3f7ad778, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_HighlightedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 713d1de0f7a93434eb89c90f55f3cf9b, type: 3}
     - target: {fileID: 1739289983470951194, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

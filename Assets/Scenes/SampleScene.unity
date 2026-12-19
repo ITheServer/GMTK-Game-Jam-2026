@@ -7050,7 +7050,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'TEMPORAL DISTORTION
 
-    +10s starting time. -20% Movespeed.'
+    +15s starting time. -20% Movespeed.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
   m_sharedMaterial: {fileID: 7789746416898750766, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
@@ -7660,7 +7660,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7, y: 4.5, z: -10}
+  m_LocalPosition: {x: 5, y: 2.5, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7792,7 +7792,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'COFFEE
 
-    +10% Movespeed.'
+    +5% Movespeed.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
   m_sharedMaterial: {fileID: 7789746416898750766, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
@@ -9159,9 +9159,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mazeCellPrefab: {fileID: 1085030177732505776, guid: bce3dc9f61c0fb14daa829d4b9b9ca66, type: 3}
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
-  mazeWidth: 15
-  mazeHeight: 10
-  mazeBorder: 2
+  mazeWidth: 11
+  mazeHeight: 6
+  mazeBorder: 0
   cellSize: 1
   collectableGenerator: {fileID: 464685514}
   exit: {fileID: 7361166838738521407, guid: 6661cebbdc40ef74a8e77945b28db89d, type: 3}
@@ -10381,7 +10381,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'MOORE''S LAW
 
-    +1s at the start of each floor for each Microchip spawned.'
+    +2s at the start of each floor for each Microchip spawned.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
   m_sharedMaterial: {fileID: 7789746416898750766, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
@@ -18668,7 +18668,7 @@ GameObject:
   - component: {fileID: 1724015318}
   - component: {fileID: 1724015317}
   m_Layer: 5
-  m_Name: Clock Speed
+  m_Name: Overtime
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18759,7 +18759,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ab78e77842825824bb0373bf558a05da, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4d53c3f95a1779b4a88c1dd0c86b15d2, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -18978,7 +18978,7 @@ Transform:
   m_GameObject: {fileID: 1767827397}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2, y: 2, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -19120,7 +19120,7 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.24, y: 0.45}
+  m_Size: {x: 0.2, y: 0.4}
   m_Direction: 0
 --- !u!1 &1785364133
 GameObject:
@@ -19437,9 +19437,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'CLOCK SPEED
+  m_text: 'Overtime
 
-    +5s whenever the last Bonus Clock is collected each floor.
+    +10s whenever the last Bonus Clock is collected each floor.
 
 '
   m_isRightToLeft: 0
@@ -24706,7 +24706,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Recalculate
 
-    +1 Free Reroll per floor. -20% Walkspeed.'
+    +1 Free Reroll per floor.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
   m_sharedMaterial: {fileID: 7789746416898750766, guid: 4e8cc4a85ffa38f45bcab8f601b2a7fc, type: 2}
@@ -25713,7 +25713,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'SNOOZE
 
-    +2s starting time.
+    +4s starting time.
 
 '
   m_isRightToLeft: 0
