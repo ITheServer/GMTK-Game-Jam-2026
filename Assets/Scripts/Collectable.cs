@@ -24,48 +24,38 @@ public class Collectable : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            cameraShakeScript.StartScreenShake(0.1f);
 
             if (collectableID == 0)//microchip
             {
+                cameraShakeScript.StartScreenShake(0.05f);
                 shopSO.coinsCollected++;
-            }
-            if (collectableID == 1)//bonus clock
-            {
-                shopSO.clocksCollected++;
-            }
-            if (shopSO.clocksCollected == shopSO.clockSpawn + 5 && collectableID == 1)//collected last clock
-            {
-                countdownSO.currentCountDownTime += shopSO.timeOnLastClock;
-            }
-            if (shopSO.coinsCollected == shopSO.coinSpawn + 5 && collectableID == 0)//collected last microchip
-            {
-                shopSO.money += shopSO.moneyOnLastCoin;
-            }
-            if (collectParticles != null)
-            {
-                Instantiate(collectParticles, transform.position, Quaternion.identity);
-            }
-            if (moneyIncrease > 0)
-            {
                 shopSO.money += moneyIncrease + shopSO.coinMoney;
                 if (shopSO.coinSeconds > 0)
                 {
                     countdownSO.currentCountDownTime += shopSO.coinSeconds;
                     countdownSO.timeIncreased = true;
                 }
-                
                 shopSO.moneyIncreased = true;
-            }
-            if (timeIncrease > 0)
-            {
-                countdownSO.currentCountDownTime += timeIncrease + shopSO.clockSeconds;
-                if (shopSO.money > 0)
+                if (shopSO.coinsCollected == shopSO.coinSpawn + 5)//collected last microchip
                 {
-                    shopSO.money += shopSO.clockMoney;
-                    shopSO.moneyIncreased = true;
+                    shopSO.money += shopSO.moneyOnLastCoin;
                 }
+
+            }
+            if (collectableID == 1)//bonus clock
+            {
+                cameraShakeScript.StartScreenShake(0.05f);
+                shopSO.clocksCollected++;
+                countdownSO.currentCountDownTime += timeIncrease + shopSO.clockSeconds;
                 countdownSO.timeIncreased = true;
+                if (shopSO.clocksCollected == shopSO.clockSpawn + 5)//collected last clock
+                {
+                    countdownSO.currentCountDownTime += shopSO.timeOnLastClock;
+                }
+            }
+            if (collectParticles != null)
+            {
+                Instantiate(collectParticles, transform.position, Quaternion.identity);
             }
             if (Exit)
             {

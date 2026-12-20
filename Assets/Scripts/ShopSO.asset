@@ -12,28 +12,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e364d7a11b1da41459bf8d042b76dc45, type: 3}
   m_Name: ShopSO
   m_EditorClassIdentifier: 
-  money: 3
+  money: 2
   enterShop: 0
-  inShop: 0
+  inShop: 1
   isPaused: 0
   screenShake: 1
-  rerollCost: 1
-  rerollsUsed: 0
-  currentRound: 2
-  moveSpeed: 0
-  coinSpawn: 0
-  clockSpawn: 0
-  countdown: 0
+  rerollCost: 2
+  rerollsUsed: 1
+  currentRound: 4
+  moveSpeed: 0.1
+  coinSpawn: 1
+  clockSpawn: 2
+  countdown: 4
   clockSeconds: 0
   coinSeconds: 0
   clockMoney: 0
   coinMoney: 0
   timeOnLastClock: 0
-  moneyOnLastCoin: 2
+  moneyOnLastCoin: 0
   clocksAtStart: 0
   timeForChipsAtStart: 0
   freeRerolls: 0
-  upgradeCount: 000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000
+  upgradeCount: 020000000100000001000000020000000000000000000000000000000000000000000000000000000000000000000000
   moneyIncreased: 0
-  clocksCollected: 5
-  coinsCollected: 3
+  clocksCollected: 6
+  coinsCollected: 7
