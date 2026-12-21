@@ -28,7 +28,9 @@ public class CameraShakeScript : MonoBehaviour
         {
             timeElapsed += Time.deltaTime;
             strength = screenShakeCurve.Evaluate(timeElapsed / duration);
-            transform.position = startPosition + (Random.insideUnitSphere.normalized * strength);
+            Vector3 direction = new Vector2(Random.Range(-1f, 1f), Random.Range(-1f, 1f)).normalized;
+            direction *= strength;
+            transform.position = startPosition + direction;
             yield return null;
         }
         transform.position = startPosition;

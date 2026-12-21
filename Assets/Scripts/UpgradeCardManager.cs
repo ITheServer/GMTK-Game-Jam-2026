@@ -105,6 +105,7 @@ public class UpgradeCardManager : MonoBehaviour
         collectableGenerator.RemoveCollectables();
         ResetCards();
         countDownController.ResetCountDown();
+        //countdown is started in maze generation script.
         StartCoroutine(mazeGenerator.StartGeneration());
         player.transform.position = new Vector2(0,0);
         shopSO.inShop = false;

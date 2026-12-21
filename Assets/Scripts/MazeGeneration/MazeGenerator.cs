@@ -18,7 +18,7 @@ public class MazeGenerator : MonoBehaviour
     [SerializeField] private GameObject exit;
     [SerializeField] private int cellsVisited = 0;
 
-
+    [SerializeField] private CountDownController countDownController;
 
     private void Start()
     {
@@ -124,7 +124,7 @@ public class MazeGenerator : MonoBehaviour
     {
         currentCell.Visit();
         ClearWalls(previousCell, currentCell);
-        yield return new WaitForSeconds(0.002f);
+        yield return new WaitForSeconds(0.03f);
 
         MazeCell nextCell;
 
@@ -144,6 +144,8 @@ public class MazeGenerator : MonoBehaviour
             {
                 cellsVisited++;//prevents multiple exits
                 Instantiate(exit, new Vector3(currentCell.transform.position.x, currentCell.transform.position.y, 0), Quaternion.identity);
+                countDownController.StartCountDown();
+                //starts countdown
             }
         } while (nextCell != null);
     }

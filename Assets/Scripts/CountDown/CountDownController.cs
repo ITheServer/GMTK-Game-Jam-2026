@@ -16,7 +16,7 @@ public class CountDownController : MonoBehaviour
         countdownSO.countDownMultiplier = 1;
         shopSO.isPaused = false;
         countdownSO.currentCountDownTime = countdownSO.baseCountDownTime;
-        countdownSO.countDownOn = true;
+        countdownSO.countDownOn = false;
 
     }
     void Update()
@@ -35,10 +35,13 @@ public class CountDownController : MonoBehaviour
         }
 
     }
+    public void StartCountDown()
+    {
+        countdownSO.countDownOn = true;
+    }
     public void ResetCountDown()//leaving shops, start game
     {
-        countdownSO.currentCountDownTime = countdownSO.baseCountDownTime + shopSO.countdown;
-        countdownSO.countDownOn = true;
+        countdownSO.currentCountDownTime = countdownSO.baseCountDownTime + shopSO.countdown; 
         countdownSO.countDownMultiplier *= (1.05f + shopSO.currentRound / 100f);
         countdownSO.currentCountDownTime += (shopSO.clockSeconds + 3) * shopSO.clocksAtStart;
         countdownSO.currentCountDownTime += (shopSO.coinSpawn + 5) * shopSO.timeForChipsAtStart;
