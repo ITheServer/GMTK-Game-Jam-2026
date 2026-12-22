@@ -5195,7 +5195,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
+  upgradeSO: {fileID: 11400000, guid: 5abe70a6d2234e9468d8d7dece93af9c, type: 2}
   cardID: 0
+  titleText: {fileID: 3329441228026545843}
+  descriptionText: {fileID: 4630158390616944737}
+  costText: {fileID: 1373198897679525130}
+  icon: {fileID: 2708032109549538663}
+  cardBackground: {fileID: 600121238056760205}
+  button: {fileID: 1461579771328305391}
   moveSpeed: 0
   coinSpawn: 0
   clockSpawn: 0
@@ -5204,7 +5211,11 @@ MonoBehaviour:
   coinSeconds: 0
   coinMoney: 0
   clockMoney: 0
-  moneyPerFiveSeconds: 0
+  timeOnLastClock: 0
+  moneyOnLastChip: 0
+  clocksAtStart: 0
+  timeForChipsAtStart: 0
+  freeRerolls: 0
   cost: 9
 --- !u!114 &-916839780169088062
 MonoBehaviour:

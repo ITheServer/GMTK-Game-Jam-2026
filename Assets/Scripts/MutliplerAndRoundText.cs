@@ -24,7 +24,9 @@ public class MutliplerAndRoundText : MonoBehaviour
         }
         else
         {
-            text.SetText("Countdown Speed x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round((countdownSO.countDownMultiplier * (1.05f + shopSO.currentRound / 100f)) * 10f) * 0.1f);
+            //text.SetText("Countdown Speed x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round((countdownSO.countDownMultiplier * (1.05f + shopSO.currentRound / 100f)) * 10f) * 0.1f);
+            text.SetText("Countdown Speed x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round(countdownSO.countDownMultiplier * 1.15f * 10f) * 0.1f);
+
         }
     }
 }

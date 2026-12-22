@@ -122,7 +122,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4630158390616944737, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_text
-      value: +1s when a Microchip is collected.
+      value: +2s when a Microchip is collected.
       objectReference: {fileID: 0}
     - target: {fileID: 4642954321796404160, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: cost
@@ -134,7 +134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4642954321796404160, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: coinSeconds
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5077536656587229475, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_Name

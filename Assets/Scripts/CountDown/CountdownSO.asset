@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4f79be8b4e2158e4c807a351a925c4af, type: 3}
   m_Name: CountdownSO
   m_EditorClassIdentifier: 
-  currentCountDownTime: 14.941309
-  baseCountDownTime: 15
-  countDownOn: 1
+  currentCountDownTime: 20
+  baseCountDownTime: 20
+  countDownOn: 0
   playerDead: 0
-  countDownMultiplier: 1.0699999
+  countDownMultiplier: 2.3130605
   timeIncreased: 0

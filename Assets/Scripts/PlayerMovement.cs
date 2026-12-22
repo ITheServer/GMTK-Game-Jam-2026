@@ -7,6 +7,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private CountdownSO countdownSO;
     [SerializeField] private ShopSO shopSO;
     [SerializeField] private float basePlayerSpeed;
+    [SerializeField] private bool tutorial;
     [SerializeField] private Rigidbody2D rb;
 
     [SerializeField] private float timeBetweenFrames;
@@ -59,7 +60,7 @@ public class PlayerMovement : MonoBehaviour
             currentFrameTime = timeBetweenFrames;
         }
 
-        if (!countdownSO.playerDead && !shopSO.inShop && countdownSO.countDownOn)
+        if ((!countdownSO.playerDead && !shopSO.inShop && countdownSO.countDownOn) || tutorial)
         {
             Vector2 moveDirection = new Vector2(0, 0);
             if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))

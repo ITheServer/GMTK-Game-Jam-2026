@@ -41,8 +41,10 @@ public class CountDownController : MonoBehaviour
     }
     public void ResetCountDown()//leaving shops, start game
     {
-        countdownSO.currentCountDownTime = countdownSO.baseCountDownTime + shopSO.countdown; 
-        countdownSO.countDownMultiplier *= (1.05f + shopSO.currentRound / 100f);
+        countdownSO.currentCountDownTime = countdownSO.baseCountDownTime + shopSO.countdown;
+        //countdownSO.countDownMultiplier *= (1.05f + shopSO.currentRound / 100f);
+        countdownSO.countDownMultiplier *= 1.15f;
+
         countdownSO.currentCountDownTime += (shopSO.clockSeconds + 3) * shopSO.clocksAtStart;
         countdownSO.currentCountDownTime += (shopSO.coinSpawn + 5) * shopSO.timeForChipsAtStart;
     }
