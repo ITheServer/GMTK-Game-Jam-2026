@@ -6,6 +6,7 @@ using UnityEngine;
 
 public class UpgradeSO : ScriptableObject
 {
+    public int[] upgradeCount;
     public List<string> names;
     public List<string> descriptions;
     public List<int> rarity;

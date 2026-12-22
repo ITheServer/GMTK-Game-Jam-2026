@@ -7,6 +7,7 @@ using UnityEngine;
 public class UpgradeCardManager : MonoBehaviour
 {
     [SerializeField] private ShopSO shopSO;
+    [SerializeField] private UpgradeSO upgradeSO;
     [SerializeField] private CountdownSO countdownSO;
 
     [SerializeField] private GameObject nextStageButton;
@@ -34,7 +35,7 @@ public class UpgradeCardManager : MonoBehaviour
         shopSO.rerollCost = 1;
         shopSO.rerollsUsed = 0;
         shopSO.inShop = false;
-        shopSO.upgradeCount = new int[12];
+        upgradeSO.upgradeCount = new int[12];
         //0 = coffee, 1 = snooze, 2 = iteration, 3 = another time, 4 = clock speed, 5 = cache money
         //6 = overclock, 7 = lag, 8 = moore's law, 9 = golden hour, 10 = temporal distortion, 11 = recalculate
         shopSO.currentRound = 1;

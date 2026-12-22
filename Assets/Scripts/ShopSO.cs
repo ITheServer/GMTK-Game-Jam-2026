@@ -33,7 +33,7 @@ public class ShopSO : ScriptableObject
     public float freeRerolls;
 
 
-    public int[] upgradeCount;
+    //public int[] upgradeCount;
     public bool moneyIncreased;
 
     public int clocksCollected;

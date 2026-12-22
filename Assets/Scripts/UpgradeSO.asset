@@ -12,7 +12,53 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52323841d61743346be67a96bb1af355, type: 3}
   m_Name: UpgradeSO
   m_EditorClassIdentifier: 
-  names: []
-  descriptions: []
-  rarity: 
-  cost: 
+  upgradeCount: 010000000000000001000000000000000000000000000000010000000000000000000000000000000000000000000000
+  names:
+  - Coffee
+  - Snooze
+  - Iteration
+  - One More Time
+  - Overtime
+  - Cache Money
+  - Overclock
+  - Lag
+  - Moore's Law
+  - Quantum Clock
+  - Temporal Distortion
+  - Recalculate
+  descriptions:
+  - +5% Movespeed.
+  - +4s starting time.
+  - '+1 Microchip Spawns per round. '
+  - +1 Bonus Clock spawns per round.
+  - +10s whenever the last Bonus Clock is collected each floor.
+  - +$2 when the last Microchip is collected each floor.
+  - +1s when you collect a Bonus Clock.
+  - +2s when a Microchip is collected.
+  - +2s at the start of each floor for each Microchip spawned.
+  - +3s when you collect a Bonus Clock.
+  - +15s starting time. -20% Movespeed.
+  - +1 Free Reroll per floor.
+  rarity: 000000000000000000000000000000000100000001000000010000000100000002000000020000000200000002000000
+  cost: 0200000002000000030000000200000004000000050000000400000006000000080000000a0000000600000006000000
+  icons:
+  - {fileID: 21300000, guid: df93bd72248b48d498fdc9ce6ff1a8a1, type: 3}
+  - {fileID: 21300000, guid: ac6044607055ba7419141e429a077299, type: 3}
+  - {fileID: 21300000, guid: 911777dbffd647a4e85a9d8a311983f4, type: 3}
+  - {fileID: 21300000, guid: e060d59677dba894790fc1b757d051b1, type: 3}
+  - {fileID: 21300000, guid: 4d53c3f95a1779b4a88c1dd0c86b15d2, type: 3}
+  - {fileID: 21300000, guid: fb0dedfaf71edca4ebbc2076644df98c, type: 3}
+  - {fileID: 21300000, guid: b40d34342e56dbf4ba27d8ee6bd45487, type: 3}
+  - {fileID: 21300000, guid: 09494fbe0bb8130488d17cf457e054c5, type: 3}
+  - {fileID: 21300000, guid: 3e237ae332563b145b9943ba6b06962f, type: 3}
+  - {fileID: 21300000, guid: 84b7fe7a9ca2d6249808fc5a52c8ab10, type: 3}
+  - {fileID: 21300000, guid: 2b869d602c818b640a7655dc029f4066, type: 3}
+  - {fileID: 21300000, guid: 8a9fd59486b0efa4aa7fb35a4c0188fb, type: 3}
+  cardBackgrounds:
+  - {fileID: 21300000, guid: 8630f566309eb154c80e57ca0b993b01, type: 3}
+  - {fileID: 21300000, guid: 172c7eaadbd0cfd44a91994d3f7ad778, type: 3}
+  - {fileID: 21300000, guid: 67b63c706deaf80458d90834a0404906, type: 3}
+  selectedCardBackgrounds:
+  - {fileID: 21300000, guid: d30c2c2545b85504793c5379a29afee6, type: 3}
+  - {fileID: 21300000, guid: 713d1de0f7a93434eb89c90f55f3cf9b, type: 3}
+  - {fileID: 21300000, guid: e9441bac16b6b0e4c9c1666209fd5e51, type: 3}

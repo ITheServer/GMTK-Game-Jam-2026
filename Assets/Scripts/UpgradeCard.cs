@@ -6,6 +6,7 @@ using UnityEngine.UI;
 
 public class UpgradeCard : MonoBehaviour
 {
+    [SerializeField] private UpgradeCounterManager upgradeCounterManager;
     [SerializeField] private ShopSO shopSO;
     [SerializeField] private UpgradeSO upgradeSO;
 
@@ -35,6 +36,7 @@ public class UpgradeCard : MonoBehaviour
 
     private void Start()
     {
+        upgradeCounterManager = FindObjectOfType<UpgradeCounterManager>();
         SpriteState spriteState = button.spriteState;
         spriteState.highlightedSprite = upgradeSO.selectedCardBackgrounds[upgradeSO.rarity[cardID]];
         spriteState.pressedSprite = upgradeSO.selectedCardBackgrounds[upgradeSO.rarity[cardID]];
@@ -52,9 +54,17 @@ public class UpgradeCard : MonoBehaviour
         if (shopSO.money >= upgradeSO.cost[cardID])
         {
             shopSO.money -= upgradeSO.cost[cardID];
-            shopSO.upgradeCount[cardID]++;
+            if (upgradeCounterManager != null)
+            {
+                upgradeCounterManager.OnCountIncreased(cardID);
+            }
+            else
+            {
+                Debug.LogError("Upgrade counter manager could not be found by upgrade card!");
+            }
+                //upgradeSO.upgradeCount[cardID]++;
 
-            shopSO.moveSpeed += moveSpeed;
+                shopSO.moveSpeed += moveSpeed;
             shopSO.coinSpawn += coinSpawn;
             shopSO.clockSpawn += clockSpawn;
             shopSO.countdown += countDown;
