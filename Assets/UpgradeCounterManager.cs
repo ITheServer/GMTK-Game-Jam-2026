@@ -7,6 +7,9 @@ public class UpgradeCounterManager : MonoBehaviour
     [SerializeField] private ShopSO shopSO;
     [SerializeField] private UpgradeSO upgradeSO;
     [SerializeField] private GameObject upgradeCounter;
+    [SerializeField] private GameObject upgradeCounterTooltip;
+    [SerializeField] private GameObject tooltipParent;
+
     // Start is called before the first frame update
     void Start()
     {
@@ -25,6 +28,9 @@ public class UpgradeCounterManager : MonoBehaviour
             GameObject spawnedCounter = Instantiate(upgradeCounter, transform);
             UpgradeCounter upgradeCounterScript = spawnedCounter.GetComponent<UpgradeCounter>();
             upgradeCounterScript.upgradeID = purchasedUpgradeID;
+            GameObject spawnedTooltip = Instantiate(upgradeCounterTooltip, tooltipParent.transform);
+            UpgradeCounterTooltip tooltipScript = spawnedTooltip.GetComponent<UpgradeCounterTooltip>();
+            tooltipScript.upgradeID = purchasedUpgradeID;
         }
         upgradeSO.upgradeCount[purchasedUpgradeID]++;
     }

@@ -5194,6 +5194,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b8fa3f98ada9f9489c979e82578ec94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  upgradeCounterManager: {fileID: 0}
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
   upgradeSO: {fileID: 11400000, guid: 5abe70a6d2234e9468d8d7dece93af9c, type: 2}
   cardID: 0
