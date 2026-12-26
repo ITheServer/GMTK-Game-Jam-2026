@@ -14,7 +14,7 @@ PlayerSettings:
   accelerometerFrequency: 60
   companyName: ITheServer
   productName: Probably Not A Bomb
-  defaultCursor: {fileID: 0}
+  defaultCursor: {fileID: 2800000, guid: abd85736223520b409e4aad0c13c12c2, type: 3}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.121568635, g: 0.050980397, b: 0.18039216, a: 1}
   m_ShowUnitySplashScreen: 1

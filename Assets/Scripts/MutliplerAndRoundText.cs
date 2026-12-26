@@ -10,23 +10,31 @@ public class MutliplerAndRoundText : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI text;
     [SerializeField] private bool showRound;
-    [SerializeField] private bool highScore;
+    //[SerializeField] private bool highScore;
     // Update is called once per frame
     void Update()
     {
-        if (highScore)
+        if (shopSO.inShop)//shows current stat and stat next round
         {
-            text.SetText("Score: Floor " + shopSO.currentRound);
+            if (showRound)
+            {
+                text.SetText("Floor " + (shopSO.currentRound - 1) + " -> " + shopSO.currentRound);
+            }
+            else
+            {
+                text.SetText("Time Mult: x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round(countdownSO.countDownMultiplier * 1.15f * 10f) * 0.1f);
+            }
         }
-        else if (showRound)
+        else//shows only current stat
         {
-            text.SetText("Floor " + (shopSO.currentRound - 1) + " -> " + shopSO.currentRound);
-        }
-        else
-        {
-            //text.SetText("Countdown Speed x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round((countdownSO.countDownMultiplier * (1.05f + shopSO.currentRound / 100f)) * 10f) * 0.1f);
-            text.SetText("Countdown Speed x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f + " -> x" + Mathf.Round(countdownSO.countDownMultiplier * 1.15f * 10f) * 0.1f);
-
+            if (showRound)
+            {
+                text.SetText("Floor " + shopSO.currentRound);
+            }
+            else
+            {
+                text.SetText("Time Mult: x" + Mathf.Round(countdownSO.countDownMultiplier * 10f) * 0.1f);
+            }
         }
     }
 }
