@@ -2640,6 +2640,8 @@ RectTransform:
   - {fileID: 1257565535}
   - {fileID: 1667571749}
   - {fileID: 219079394}
+  - {fileID: 1931899920}
+  - {fileID: 1649661078}
   - {fileID: 1271597830}
   - {fileID: 1552492750}
   - {fileID: 1432107736}
@@ -2794,7 +2796,6 @@ MonoBehaviour:
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
   text: {fileID: 492524073}
   showRound: 1
-  highScore: 1
 --- !u!222 &492524075
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -6878,8 +6879,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2138507959}
-  - {fileID: 1649661078}
-  - {fileID: 1931899920}
   - {fileID: 1760171942}
   m_Father: {fileID: 491300869}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -8886,11 +8885,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1271597830}
+  m_Father: {fileID: 491300869}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -200.00003, y: -45}
+  m_AnchoredPosition: {x: -75, y: -110}
   m_SizeDelta: {x: 200, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1649661079
@@ -8913,7 +8912,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Countdown Speed: x1 > x1.1'
+  m_text: 'Countdown Speed: x1'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
   m_sharedMaterial: {fileID: 916718625508681119, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
@@ -8998,7 +8997,6 @@ MonoBehaviour:
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
   text: {fileID: 1649661079}
   showRound: 0
-  highScore: 0
 --- !u!222 &1649661081
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -10680,12 +10678,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1271597830}
+  m_Father: {fileID: 491300869}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -25, y: -45}
-  m_SizeDelta: {x: 100, y: 12}
+  m_AnchoredPosition: {x: 75, y: -110}
+  m_SizeDelta: {x: 200, y: 12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1931899921
 MonoBehaviour:
@@ -10707,7 +10705,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Floor 1 > 2
+  m_text: Floor 1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
   m_sharedMaterial: {fileID: 916718625508681119, guid: a83b2a688dbff19449f550b5509e2a01, type: 2}
@@ -10741,7 +10739,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 4
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -10792,7 +10790,6 @@ MonoBehaviour:
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
   text: {fileID: 1931899921}
   showRound: 1
-  highScore: 0
 --- !u!222 &1931899923
 CanvasRenderer:
   m_ObjectHideFlags: 0

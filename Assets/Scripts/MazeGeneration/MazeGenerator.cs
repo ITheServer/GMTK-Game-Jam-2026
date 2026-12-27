@@ -142,6 +142,7 @@ public class MazeGenerator : MonoBehaviour
             }
             if (cellsVisited == (mazeHeight - (mazeBorder * 2)) * (mazeWidth - (mazeBorder * 2)) - 1)//end of long
             {
+                shopSO.exitPos = new Vector3(currentCell.transform.position.x, currentCell.transform.position.y, 0);
                 cellsVisited++;//prevents multiple exits
                 Instantiate(exit, new Vector3(currentCell.transform.position.x, currentCell.transform.position.y, 0), Quaternion.identity);
                 countDownController.StartCountDown();

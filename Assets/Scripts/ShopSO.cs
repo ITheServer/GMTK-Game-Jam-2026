@@ -32,6 +32,7 @@ public class ShopSO : ScriptableObject
     public float timeForChipsAtStart;
     public float freeRerolls;
 
+    public Vector3 exitPos;
 
     //public int[] upgradeCount;
     public bool moneyIncreased;

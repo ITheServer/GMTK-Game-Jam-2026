@@ -50,6 +50,7 @@ public class Collectable : MonoBehaviour
                 countdownSO.timeIncreased = true;
                 if (shopSO.clocksCollected == shopSO.clockSpawn + 5)//collected last clock
                 {
+                    Debug.Log("Overtime");
                     countdownSO.currentCountDownTime += shopSO.timeOnLastClock;
                 }
             }
