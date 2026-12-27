@@ -2816,6 +2816,7 @@ MonoBehaviour:
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
   basePlayerSpeed: 40
+  tutorial: 1
   rb: {fileID: 158330391}
   timeBetweenFrames: 0.1
   currentFrameTime: 0

@@ -15,25 +15,24 @@ public class CameraShakeScript : MonoBehaviour
     }
     public void StartScreenShake(float duration)
     {
-        if (shopSO.screenShake)
+        if (shopSO.screenShake)//screenshake toggled in settings
         {
             StartCoroutine(CameraShake(duration));
         }
     }
      public IEnumerator CameraShake(float duration)
     {
-        if (shopSO.screenShake)
+        float timeElapsed = 0;
+        float strength;
+        while (timeElapsed < duration)
         {
-            float timeElapsed = 0;
-            float strength;
-            while (timeElapsed < duration)
-            {
-                timeElapsed += Time.deltaTime;
-                strength = screenShakeCurve.Evaluate(timeElapsed / duration);
-                transform.position = startPosition + (Random.insideUnitSphere.normalized * strength);
-                yield return null;
-            }
-            transform.position = startPosition;
+            timeElapsed += Time.deltaTime;
+            strength = screenShakeCurve.Evaluate(timeElapsed / duration);
+            Vector3 direction = new Vector2(Random.Range(-1f, 1f), Random.Range(-1f, 1f)).normalized;
+            direction *= strength;
+            transform.position = startPosition + direction;
+            yield return null;
         }
-    }
+        transform.position = startPosition;
+     }
 }

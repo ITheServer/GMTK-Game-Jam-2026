@@ -10,7 +10,9 @@ public class ShopSO : ScriptableObject
     public bool enterShop;
     public bool inShop;
     public bool isPaused;
+
     public bool screenShake;
+
     public int rerollCost;
     public int rerollsUsed;
 
@@ -31,7 +33,7 @@ public class ShopSO : ScriptableObject
     public float freeRerolls;
 
 
-    public int[] upgradeCount;
+    //public int[] upgradeCount;
     public bool moneyIncreased;
 
     public int clocksCollected;

@@ -16,6 +16,22 @@ PrefabInstance:
       propertyPath: m_text
       value: 'Cost: $2'
       objectReference: {fileID: 0}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_PressedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d30c2c2545b85504793c5379a29afee6, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_DisabledSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 8630f566309eb154c80e57ca0b993b01, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_SelectedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 8630f566309eb154c80e57ca0b993b01, type: 3}
+    - target: {fileID: 1461579771328305391, guid: a303a06aea0060f479195b715d144df9, type: 3}
+      propertyPath: m_SpriteState.m_HighlightedSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: d30c2c2545b85504793c5379a29afee6, type: 3}
     - target: {fileID: 1739289983470951194, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -106,7 +122,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4630158390616944737, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_text
-      value: +2s starting time.
+      value: +4s starting time.
       objectReference: {fileID: 0}
     - target: {fileID: 4642954321796404160, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: cost
@@ -118,7 +134,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4642954321796404160, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: countDown
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5077536656587229475, guid: a303a06aea0060f479195b715d144df9, type: 3}
       propertyPath: m_Name

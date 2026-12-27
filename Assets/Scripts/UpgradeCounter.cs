@@ -2,28 +2,28 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class UpgradeCounter : MonoBehaviour
 {
     [SerializeField] private ShopSO shopSO;
-    [SerializeField] private GameObject[] counters;
-    [SerializeField] private TextMeshProUGUI[] counterText;
+    [SerializeField] private UpgradeSO upgradeSO;
+    public int upgradeID;
+    [SerializeField] private TextMeshProUGUI countText;
+    [SerializeField] private TextMeshProUGUI countTextBG;
+
+    [SerializeField] private Image icon;
 
 
-    // Update is called once per frame
+    private void Start()
+    {
+        icon.sprite = upgradeSO.icons[upgradeID];
+
+    }
     void Update()
     {
-        for (int i = 0; i < counters.Length; i++)
-        {
-            if (shopSO.upgradeCount[i] > 0)//makes sure upgrade doesn't show up before picked.
-            {
-                counters[i].SetActive(true);
-                counterText[i].SetText("x" + shopSO.upgradeCount[i]);
-            }
-            else
-            {
-                counters[i].SetActive(false);
-            }
-        }
+        countText.SetText("x"+ upgradeSO.upgradeCount[upgradeID]);
+        countTextBG.SetText("x" + upgradeSO.upgradeCount[upgradeID]);
+       
     }
 }
