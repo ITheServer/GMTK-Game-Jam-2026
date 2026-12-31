@@ -9,11 +9,11 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6436755398569711783}
-  - component: {fileID: 1169754259776796218}
-  - component: {fileID: 380942074456375919}
-  - component: {fileID: 9114361339199741521}
-  - component: {fileID: 274544009555691820}
-  - component: {fileID: -4821871776013424711}
+  - component: {fileID: 2709103479445877549}
+  - component: {fileID: 6712736466520832427}
+  - component: {fileID: 1752338827230398778}
+  - component: {fileID: 572526463720426485}
+  - component: {fileID: 7236725562867315723}
   m_Layer: 0
   m_Name: Coin
   m_TagString: Untagged
@@ -36,7 +36,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &1169754259776796218
+--- !u!212 &2709103479445877549
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -88,7 +88,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &380942074456375919
+--- !u!114 &6712736466520832427
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -106,7 +106,7 @@ MonoBehaviour:
   displacement: 0
   startPos: {x: 0, y: 0}
   randomiseStart: 1
---- !u!50 &9114361339199741521
+--- !u!50 &1752338827230398778
 Rigidbody2D:
   serializedVersion: 4
   m_ObjectHideFlags: 0
@@ -133,7 +133,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &274544009555691820
+--- !u!114 &572526463720426485
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -147,7 +147,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
-  rb: {fileID: 9114361339199741521}
+  rb: {fileID: 0}
   moneyIncrease: 1
   timeIncrease: 0
   Exit: 0
@@ -155,7 +155,7 @@ MonoBehaviour:
   sceneChangeScript: {fileID: 0}
   collectableID: 0
   cameraShakeScript: {fileID: 0}
---- !u!61 &-4821871776013424711
+--- !u!61 &7236725562867315723
 BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

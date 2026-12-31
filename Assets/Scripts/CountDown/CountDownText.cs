@@ -22,6 +22,20 @@ public class CountDownText : MonoBehaviour
         effectTimer += Time.deltaTime;
         float sizeIncrease = (effectLength / effectTimer) / 2 * effectStrength;
         transform.localScale = new Vector3(1 + sizeIncrease, 1 + sizeIncrease, 1);
-        text.SetText((Mathf.Round(countdownSO.currentCountDownTime * 10) * 0.1).ToString());//code to round to 1 decimal place
+
+        //makes sure counter always keeps at least 3 digits.
+        if (countdownSO.currentCountDownTime >= 100)
+        {
+            text.SetText(Mathf.Round(countdownSO.currentCountDownTime).ToString());//round to integer
+        }
+        //if (countdownSO.currentCountDownTime >= 10)
+        //{
+        //    text.SetText((Mathf.Round(countdownSO.currentCountDownTime * 10) * 0.1).ToString());//round to 1 decimal place
+        //}
+        else
+        {
+            text.SetText((Mathf.Round(countdownSO.currentCountDownTime * 10) * 0.1).ToString());//round to 1 decimal place
+            //text.SetText((Mathf.Round(countdownSO.currentCountDownTime * 100) * 0.01).ToString());//round to 2 decimal places
+        }
     }
 }
