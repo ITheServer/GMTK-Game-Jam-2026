@@ -9,10 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4101253321386602956}
-  - component: {fileID: 4421564390753661698}
-  - component: {fileID: 7081062831846559093}
-  - component: {fileID: 4431879644210244831}
-  - component: {fileID: 7892550718922151407}
+  - component: {fileID: 3342731436246628029}
+  - component: {fileID: 4565962558989443246}
+  - component: {fileID: 1071839211283010564}
+  - component: {fileID: 9117808444306850488}
   m_Layer: 0
   m_Name: Exit
   m_TagString: Untagged
@@ -35,7 +35,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!212 &4421564390753661698
+--- !u!212 &3342731436246628029
 SpriteRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -87,7 +87,7 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!50 &7081062831846559093
+--- !u!50 &4565962558989443246
 Rigidbody2D:
   serializedVersion: 4
   m_ObjectHideFlags: 0
@@ -114,7 +114,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!58 &4431879644210244831
+--- !u!58 &1071839211283010564
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -149,7 +149,7 @@ CircleCollider2D:
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
   m_Radius: 0.32
---- !u!114 &7892550718922151407
+--- !u!114 &9117808444306850488
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -163,9 +163,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   shopSO: {fileID: 11400000, guid: 9e1d21927a657ca4f967f2377f6af741, type: 2}
   countdownSO: {fileID: 11400000, guid: 8ca1707d74b19d54e9203f28c1871145, type: 2}
-  rb: {fileID: 7081062831846559093}
+  rb: {fileID: 0}
   moneyIncrease: 0
   timeIncrease: 0
   Exit: 1
   collectParticles: {fileID: 6771160884778995015, guid: 3f06ea769da5dc74bbf6f1cb625e04f3, type: 3}
   sceneChangeScript: {fileID: 0}
+  collectableID: 0
+  cameraShakeScript: {fileID: 0}
