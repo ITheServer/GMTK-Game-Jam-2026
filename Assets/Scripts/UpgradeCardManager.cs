@@ -60,7 +60,7 @@ public class UpgradeCardManager : MonoBehaviour
         rerollPriceText.SetText("Reroll: $" + (shopSO.rerollCost - shopSO.freeRerolls));
         if (shopSO.freeRerolls > shopSO.rerollsUsed)
         {
-            rerollPriceText.SetText("Reroll: Free");
+            rerollPriceText.SetText("Reroll: $0");
         }
         if (shopSO.enterShop)
         {
